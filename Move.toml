@@ -1,0 +1,15 @@
+[package]
+name = "Crypto-Subscription-Payment-System"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0x124bd58cd417d1140b0a654c9668366fe3029114f9fbe035bb095613391b23b4"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
